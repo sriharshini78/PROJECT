@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Help Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Help Connect</h1>
+    <p>One click can connect you to help when it matters most</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#women">Women</a>
+    <a href="#children">Children</a>
+    <a href="#senior">Senior</a>
+    <a href="#cyber">Cyber</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <h2>Emergency Services</h2>
+
+    <div class="card">
+        <h3>🚨 National Emergency (112)</h3>
+        <p>Use for any emergency: police, fire, ambulance.</p>
+        <button onclick="callNumber('112')">📞 Call Now</button>
+    </div>
+
+    <div class="card">
+        <h3>🚓 Police (100)</h3>
+        <p>For crime, theft, or immediate danger.</p>
+        <button onclick="callNumber('100')">📞 Call Police</button>
+    </div>
+
+    <div class="card">
+        <h3>🚑 Ambulance (108)</h3>
+        <p>For medical emergencies and accidents.</p>
+        <button onclick="callNumber('108')">📞 Call Ambulance</button>
+    </div>
+
+    <button class="location-btn" onclick="findNearby()">📍 Find Nearby Help</button>
+</section>
+
+<!-- WOMEN -->
+<section id="women">
+    <h2>Women Safety</h2>
+
+    <div class="card">
+        <h3>👩 Women Helpline (1091)</h3>
+        <p>For harassment or unsafe situations.</p>
+        <button onclick="callNumber('1091')">📞 Call Now</button>
+    </div>
+
+    <div class="card">
+        <h3>⚖️ Domestic Violence (181)</h3>
+        <p>Support for domestic abuse cases.</p>
+        <button onclick="callNumber('181')">📞 Call Now</button>
+    </div>
+</section>
+
+<!-- CHILDREN -->
+<section id="children">
+    <h2>Children Safety</h2>
+
+    <div class="card">
+        <h3>👶 Child Helpline (1098)</h3>
+        <p>For child abuse or missing child cases.</p>
+        <button onclick="callNumber('1098')">📞 Call Now</button>
+    </div>
+</section>
+
+<!-- SENIOR -->
+<section id="senior">
+    <h2>Senior Citizen Safety</h2>
+
+    <div class="card">
+        <h3>👴 Senior Helpline (14567)</h3>
+        <p>Support for elderly safety and assistance.</p>
+        <button onclick="callNumber('14567')">📞 Call Now</button>
+    </div>
+</section>
+
+<!-- CYBER -->
+<section id="cyber">
+    <h2>Cyber Safety</h2>
+
+    <div class="card">
+        <h3>💻 Cyber Crime (1930)</h3>
+        <p>Report online fraud or scams.</p>
+        <button onclick="callNumber('1930')">📞 Call Now</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Help Connect</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
